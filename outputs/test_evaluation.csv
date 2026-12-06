@@ -1,0 +1,2 @@
+model,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc
+Logistic Regression,0.8,0.52,0.883495145631068,0.6546762589928058,0.9111277072442121

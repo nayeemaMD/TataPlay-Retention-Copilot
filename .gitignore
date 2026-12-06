@@ -3,3 +3,23 @@
 __pycache__/
 *.py[cod]
 .vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Editor and operating system
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
